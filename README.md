@@ -42,4 +42,6 @@ This dashboard enables data-driven decision-making by highlighting performance t
 ## Author
 Dhivya S 
 Aspiring Data Analyst skilled in Power BI, SQL, Excel, and Python
+![Dashboard](dashboard.png)
+
 
